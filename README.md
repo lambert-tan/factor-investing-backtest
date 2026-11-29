@@ -2,7 +2,7 @@
 
 The random forest picked 30 stocks each quarter. Over 67 quarters, those stocks returned 15.3% a year before costs, against 13.0% for an equal-weight portfolio of every eligible stock. That looked promising until I counted the winners. Of the 30 names selected, an average of 6.19 actually finished in the top 30. A random draw from the same pool would have found 5.79.
 
-That gap between portfolio performance and forecasting skill is why I would defer a product launch. This is my portfolio edition of a team research project at Queen’s University, Smith School of Business. My work focused on the rolling model comparison, feature analysis and historical portfolio backtest. I worked with a teammate to reconcile our modelling notebooks and results. The later public-data study, report and presentation are credited to the DARES project team.
+That gap between portfolio performance and forecasting skill is why I would defer a product launch. This is my portfolio edition of a team research project at Queen’s University, Smith School of Business. My work focused on the rolling model comparison, feature analysis and historical portfolio backtest. I worked with a teammate to reconcile our modelling notebooks and results. The DARES project team completed the public-data study and final report.
 
 ## What an investor could have known
 
@@ -41,7 +41,7 @@ The extension retained 130 of the 139 stocks in the December 2022 cohort after s
 
 - [Research notebook](research.ipynb) — panel construction, rolling models, basket formation, robustness checks and public-data follow-up.
 - [Historical results](results/historical) and [public-data results](results/public) — quarterly returns, model comparisons, cost scenarios and December 2023 holdings.
-- [Team presentation](reports/team-presentation.pptx) and [technical report](reports/team-report.docx) — original group deliverables.
+- [Final Report](reports/final-report.docx) — methods, portfolio results and the product recommendation.
 - [Extension code](aim_extension) — point-in-time filing selection, portfolio evaluation and data checks.
 
 ## Reproduce the headline numbers
