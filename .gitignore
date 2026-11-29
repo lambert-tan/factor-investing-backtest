@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.xlsx
+/Company_Financial_Ratios*.csv
+/output/
+/results_step2_3_final/
+/aim_extension/raw_prices/
+/aim_extension/raw_sec/
+/aim_extension/results/
+/aim_extension/wrds_extension/
